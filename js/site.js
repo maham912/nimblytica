@@ -175,6 +175,7 @@
           <a href="${p("demo/samples.html")}">Samples</a>
           <a href="${p("health-check-kit.html")}">Kit $149</a>
           <a href="${p("trust.html")}">Trust</a>
+          <a href="${p("privacy.html")}">Privacy</a>
           <a href="mailto:hello@nimblytica.com">hello@nimblytica.com</a>
         </nav>
       </div>`;
